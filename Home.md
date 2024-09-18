@@ -46,8 +46,7 @@ laying a skeleton out for now. this is ai generated slop for now.
 
 ## 3. Virtualization
 
-![Alt text](
-![image](https://github.com/user-attachments/assets/0e513f15-a686-44fc-af03-46c2b72ca92a) "Virtualization Diagram")
+![Alt text](https://www.cloud4u.com/upload/medialibrary/e69/what-is-a-virtualization-techology.png "Virtualization Diagram")
 [link](https://github.com/ChrisAbdo/IS373/wiki/Virtualization)
 
 
