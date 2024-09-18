@@ -19,6 +19,9 @@ laying a skeleton out for now. this is ai generated slop for now.
 
 ## 2. Containerization
 
+![Alt text](https://www.simform.com/wp-content/uploads/2022/05/containerization-use-cases.png "a title")
+[link](https://github.com/ChrisAbdo/IS373/wiki/Containerization)
+
 ### Docker
 
 - Open-source platform for developing, shipping, and running applications
