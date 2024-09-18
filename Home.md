@@ -52,6 +52,10 @@ laying a skeleton out for now. this is ai generated slop for now.
   - Paravirtualization
   - Hardware-assisted virtualization
 
+![Alt text](
+![image](https://github.com/user-attachments/assets/0e513f15-a686-44fc-af03-46c2b72ca92a) "Virtualization Diagram")
+[link](https://github.com/ChrisAbdo/IS373/wiki/Virtualization)
+
 ## 4. Kernels
 
 - Core component of an operating system
