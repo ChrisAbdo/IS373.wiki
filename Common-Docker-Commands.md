@@ -1,3 +1,6 @@
+I see what you mean! Let's format it so that the introductory text and commands are clearly separated. Here's the corrected version:
+
+```markdown
 # Common Docker Commands
 
 ## Table of Contents
@@ -16,24 +19,25 @@ Docker commands are essential for managing containers and images effectively. Th
 
 ## Basic Commands
 
-<details>
-<summary>Click to expand Basic Commands</summary>
+Here are some foundational commands for interacting with Docker:
 
-These are foundational commands for interacting with Docker:
+### Check Docker version
 
-
-# Check Docker version
+```bash
 docker --version
+```
 
-# Display Docker help
+### Display Docker help
+
+```bash
 docker --help
-</details>
-Container Management
-<details> <summary>Click to expand Container Management</summary>
+```
+
+## Container Management
+
 Commands to manage Docker containers:
 
-
-
+```bash
 # List running containers
 docker ps
 
@@ -60,13 +64,13 @@ docker logs <container_id>
 
 # Execute a command inside a running container
 docker exec -it <container_id> <command>
-</details>
-Image Management
-<details> <summary>Click to expand Image Management</summary>
+```
+
+## Image Management
+
 Commands for handling Docker images:
 
-
-
+```bash
 # List Docker images
 docker images
 
@@ -84,12 +88,13 @@ docker tag <image_id> <new_image_name>:<tag>
 
 # Push an image to a Docker registry
 docker push <image_name>:<tag>
-</details>
-Networking Commands
-<details> <summary>Click to expand Networking Commands</summary>
+```
+
+## Networking Commands
+
 Commands to manage Docker networking:
 
-
+```bash
 # List Docker networks
 docker network ls
 
@@ -101,13 +106,13 @@ docker network connect <network_name> <container_id>
 
 # Disconnect a container from a network
 docker network disconnect <network_name> <container_id>
-</details>
-Docker Compose Commands
-<details> <summary>Click to expand Docker Compose Commands</summary>
+```
+
+## Docker Compose Commands
+
 Common commands for managing multi-container applications with Docker Compose:
 
-
-
+```bash
 # Start services defined in docker-compose.yml
 docker-compose up
 
@@ -122,8 +127,11 @@ docker-compose logs
 
 # Scale services (e.g., run 3 instances of a service)
 docker-compose up --scale <service_name>=<number>
-</details>
-Conclusion
+```
+
+## Conclusion
+
 Mastering these common Docker commands will significantly enhance your ability to manage containers and images efficiently. Whether you are deploying applications, managing environments, or collaborating with teams, these commands form the foundation of your Docker workflow.
 
 Feel free to explore more advanced commands and features as you become more comfortable with Docker!
+```
