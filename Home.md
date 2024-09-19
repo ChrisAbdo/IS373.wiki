@@ -1,8 +1,7 @@
 Welcome to the IS373 wiki!
 
-# Developer Roadmap
-
-# Etc etc etc
+> [!IMPORTANT]
+> This Wiki is a work in progress. It will be updated periodically as we learn more about the technology.
 
 # Docker Notes
 
