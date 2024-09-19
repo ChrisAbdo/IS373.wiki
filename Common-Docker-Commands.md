@@ -131,6 +131,3 @@ docker-compose up --scale <service_name>=<number>
 ## Conclusion
 
 Mastering these common Docker commands will significantly enhance your ability to manage containers and images efficiently. Whether you are deploying applications, managing environments, or collaborating with teams, these commands form the foundation of your Docker workflow.
-
-Feel free to explore more advanced commands and features as you become more comfortable with Docker!
-```
