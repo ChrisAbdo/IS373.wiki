@@ -1,6 +1,5 @@
 I see what you mean! Let's format it so that the introductory text and commands are clearly separated. Here's the corrected version:
 
-```markdown
 # Common Docker Commands
 
 ## Table of Contents
