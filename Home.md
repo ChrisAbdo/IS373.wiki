@@ -85,6 +85,6 @@ View the Wiki page here: [Common Docker Commands](https://github.com/ChrisAbdo/I
 
 ## 6. Docker vs. Virtual Machines
 
-- Containers share the host OS kernel, while VMs have their own OS
-- Containers are lighter and faster to start compared to VMs
-- VMs provide stronger isolation but consume more resources
+Docker and virtual machines (VMs) are both virtualization technologies, but they differ significantly in architecture and use cases. Docker containers share the host OS kernel, making them lightweight and faster to start, while VMs run on hypervisors with their own OS, providing stronger isolation at the cost of resource consumption.
+
+View the Wiki page here: [Docker vs. Virtual Machines](https://github.com/ChrisAbdo/IS373/wiki/Docker-vs.-Virtual-Machines).
