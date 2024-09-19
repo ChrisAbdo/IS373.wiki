@@ -78,12 +78,10 @@ View the Wiki page here: [Containerization](https://github.com/ChrisAbdo/IS373/w
   <img src="https://media.geeksforgeeks.org/wp-content/uploads/20230613115937/Docker-Cheatsheet.webp" alt="Docker Command Images">
 </a>
 
-- `docker run`: Create and start a container
-- `docker build`: Build an image from a Dockerfile
-- `docker pull`: Download an image from a registry
-- `docker push`: Upload an image to a registry
-- `docker ps`: List running containers
-- `docker images`: List available images
+Docker commands are essential for managing containers and images effectively, providing a comprehensive set of tools for developers. This guide covers basic commands, container and image management, networking, and Docker Compose.
+
+View the Wiki page here: [Common Docker Commands](https://github.com/ChrisAbdo/IS373/wiki/Common-Docker-Commands).
+
 
 ## 6. Docker vs. Virtual Machines
 
