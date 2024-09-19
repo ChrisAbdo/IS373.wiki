@@ -19,8 +19,13 @@ laying a skeleton out for now. this is ai generated slop for now.
 
 ## 2. Containerization
 
-![Alt text](https://www.simform.com/wp-content/uploads/2022/05/containerization-use-cases.png "a title")
-[link](https://github.com/ChrisAbdo/IS373/wiki/Containerization)
+<a href="https://github.com/ChrisAbdo/IS373/wiki/Containerization">
+  <img src="https://www.simform.com/wp-content/uploads/2022/05/containerization-use-cases.png" alt="Containerization Image">
+</a>
+
+Containerization is the process of packaging software code and all its dependencies into a single unit—called a container—that can run uniformly and consistently across any computing environment.
+
+View the Wiki page here: [Containerization](https://github.com/ChrisAbdo/IS373/wiki/Containerization).
 
 ### Docker
 
