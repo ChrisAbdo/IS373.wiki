@@ -74,7 +74,7 @@ View the Wiki page here: [Containerization](https://github.com/ChrisAbdo/IS373/w
 
 ## 5. Common Docker Commands
 
-<a href="https://github.com/ChrisAbdo/IS373/wiki/Containerization">
+<a href="https://github.com/ChrisAbdo/IS373/wiki/Common-Docker-Commands">
   <img src="https://media.geeksforgeeks.org/wp-content/uploads/20230613115937/Docker-Cheatsheet.webp" alt="Docker Command Images">
 </a>
 
