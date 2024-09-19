@@ -47,5 +47,3 @@ Docker containers and virtual machines (VMs) are both technologies used for virt
 ## Conclusion
 
 In summary, Docker containers offer efficiency, speed, and resource savings, making them a popular choice for modern application development and deployment. Virtual machines provide stronger isolation and security at the cost of increased resource usage and slower performance. The decision between using Docker or VMs should be based on the specific needs of your applications and the environment in which they will run.
-
-View the Wiki page here: [Docker vs. Virtual Machines](https://github.com/ChrisAbdo/IS373/wiki/Docker-vs-Virtual-Machines).
