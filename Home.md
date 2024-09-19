@@ -12,9 +12,14 @@ laying a skeleton out for now. this is ai generated slop for now.
 
 ## 1. WSL2 (Windows Subsystem for Linux 2)
 
-- Virtualization technology that enables running Linux environments on Windows
-- Provides better performance and compatibility compared to WSL1
-- Required for running Docker on Windows
+<a href="https://github.com/ChrisAbdo/IS373/wiki/Containerization">
+  <img src="https://media.licdn.com/dms/image/D5612AQEmgjGluk75Lw/article-cover_image-shrink_600_2000/0/1681454964046?e=2147483647&v=beta&t=fCN2Q81SbM8gJn35PM2bjLXy-z-RTWlX3iuI6b_arA4" alt="WSL2">
+</a>
+
+WSL2 is the second version of the Windows Subsystem for Linux, allowing Windows users to run a full Linux kernel in a lightweight virtual machine for improved compatibility and performance with Linux applications.
+
+View the Wiki page here: [WSL2](https://github.com/ChrisAbdo/IS373/wiki/WSL2-(Windows-Subsystem-for-Linux)).
+
 
 ## 2. Containerization
 
