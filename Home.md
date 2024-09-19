@@ -85,6 +85,10 @@ View the Wiki page here: [Common Docker Commands](https://github.com/ChrisAbdo/I
 
 ## 6. Docker vs. Virtual Machines
 
+<a href="https://github.com/ChrisAbdo/IS373/wiki/Docker-vs.-Virtual-Machines">
+  <img src="https://miro.medium.com/v2/resize:fit:1163/1*KtazvJZ-IX6aoq3jCjD5tA.png" alt=" Docker vs. Virtual Machines">
+</a>
+
 Docker and virtual machines (VMs) are both virtualization technologies, but they differ significantly in architecture and use cases. Docker containers share the host OS kernel, making them lightweight and faster to start, while VMs run on hypervisors with their own OS, providing stronger isolation at the cost of resource consumption.
 
 View the Wiki page here: [Docker vs. Virtual Machines](https://github.com/ChrisAbdo/IS373/wiki/Docker-vs.-Virtual-Machines).
