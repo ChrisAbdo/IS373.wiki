@@ -69,6 +69,10 @@ View the Wiki page here: [Containerization](https://github.com/ChrisAbdo/IS373/w
 
 ## 5. Common Docker Commands
 
+<a href="https://github.com/ChrisAbdo/IS373/wiki/Containerization">
+  <img src="https://user-images.githubusercontent.com/313480/210130087-62a755f7-499c-4f5a-a91c-9151ac82417e.png" alt="Docker Command Images">
+</a>
+
 - `docker run`: Create and start a container
 - `docker build`: Build an image from a Dockerfile
 - `docker pull`: Download an image from a registry
