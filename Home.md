@@ -3,7 +3,7 @@ Welcome to the IS373 wiki!
 > [!IMPORTANT]
 > This Wiki is a work in progress. It will be updated periodically as we learn more about the technology.
 
-# Docker Notes
+# IS373 Wiki - Alumni
 
 documentation about WSL2, all stuff required to run docker, containerization (docker, kubernetes), virtualization, kernels, commands, etc
 
