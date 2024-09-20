@@ -67,6 +67,10 @@ View the Wiki page here: [Virtualization](https://github.com/ChrisAbdo/IS373/wik
 
 ## 4. Kernels
 
+![Alt text](https://upload.wikimedia.org/wikipedia/commons/thumb/8/8f/Kernel_Layout.svg/1200px-Kernel_Layout.svg.png "Kernel Diagram")
+
+View the Wiki page here: [Kernels](https://github.com/ChrisAbdo/IS373/wiki/Kernels)
+
 - Core component of an operating system
 - Manages system resources and hardware
 - Provides low-level services to other parts of the OS
