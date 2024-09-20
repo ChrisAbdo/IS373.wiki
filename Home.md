@@ -57,7 +57,7 @@ View the Wiki page here: [Containerization](https://github.com/ChrisAbdo/IS373/w
 
 ![Alt text](https://www.cloud4u.com/upload/medialibrary/e69/what-is-a-virtualization-techology.png "Virtualization Diagram")
 
-View the Wiki page here: [Virtualization](https://github.com/ChrisAbdo/IS373/wiki/Virtualization)
+View the Wiki page here: [Virtualization](https://github.com/ChrisAbdo/IS373/wiki/Virtualization).
 
 - Technology that creates virtual versions of computing resources
 - Types:
@@ -69,7 +69,7 @@ View the Wiki page here: [Virtualization](https://github.com/ChrisAbdo/IS373/wik
 
 ![Alt text](https://upload.wikimedia.org/wikipedia/commons/thumb/8/8f/Kernel_Layout.svg/1200px-Kernel_Layout.svg.png "Kernel Diagram")
 
-View the Wiki page here: [Kernels](https://github.com/ChrisAbdo/IS373/wiki/Kernels)
+View the Wiki page here: [Kernels](https://github.com/ChrisAbdo/IS373/wiki/Kernels).
 
 - Core component of an operating system
 - Manages system resources and hardware
