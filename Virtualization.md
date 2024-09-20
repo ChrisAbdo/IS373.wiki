@@ -1,4 +1,4 @@
-Virtualization is the process of creating a virtual version of something, such as hardware platforms, storage devices, and networks. It allows a single physical machine to run multiple operating systems (OSes) simultaneously by abstracting the hardware and resources. Let’s explore the three main types of virtualization—Full Virtualization, Paravirtualization, and Hardware-assisted Virtualization—with examples, graphs, and terminal snippets for each.
+Virtualization is the process of creating a virtual version of a system, such as hardware platforms, storage devices, and networks. It allows a single physical machine to run multiple operating systems (OSes) simultaneously by abstracting the hardware and resources. Let’s explore the three main types of virtualization—Full Virtualization, Paravirtualization, and Hardware-assisted Virtualization—with examples, graphs, and terminal snippets for each.
 
 1. Full Virtualization
 Definition:
@@ -19,7 +19,7 @@ High overhead: Emulation of hardware can lead to a significant performance hit.
 Diagram:
 Here’s a basic diagram of full virtualization:
 
-sql
+SQL
 Copy code
 |--------------------------|
 | Guest OS 1 (Unmodified)   |
