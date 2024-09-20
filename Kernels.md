@@ -1,15 +1,25 @@
 Understanding Kernels: Managing System Resources and Hardware
+
 Introduction to Kernels
+
 A kernel is the core component of an operating system (OS) that manages system resources and hardware interactions. It serves as a bridge between applications and the physical hardware of a computer, ensuring that software can effectively utilize the hardware without needing to manage low-level operations directly.
 
 Key Functions of Kernels
+
 Resource Management: The kernel allocates resources such as CPU time, memory, and I/O devices to various processes.
+
 Hardware Abstraction: It provides a consistent interface for applications to interact with different hardware devices.
+
 Process Management: The kernel handles the creation, scheduling, and termination of processes.
+
 Memory Management: It manages the system's memory, including RAM and cache, ensuring that processes have access to memory as needed.
+
 Device Management: The kernel communicates with hardware devices through drivers, which translate OS commands into device-specific operations.
+
 Types of Kernels
+
 1. Monolithic Kernels
+
 A monolithic kernel includes all the operating system services within a single large block of code running in a single address space. It can provide high performance due to minimal overhead from inter-process communication.
 
 Example: Linux kernel.
@@ -24,6 +34,7 @@ int init_module(void) {
     printk(KERN_INFO "Hello, Kernel!\n");
     return 0;
 }
+
 2. Microkernels
 Microkernels minimize the amount of code that runs in the kernel mode, providing only the most essential services, while running other services in user space. This design enhances stability and security.
 
@@ -43,7 +54,9 @@ Hybrid kernels combine elements of both monolithic and microkernels, allowing so
 Example: Windows NT kernel.
 
 Kernel Services to the Operating System
+
 1. System Calls
+
 Kernels provide system calls as an interface for applications to request services from the operating system. Common system calls include:
 
 File Operations: open(), read(), write(), close().
@@ -65,6 +78,7 @@ Copy code
 void keyboard_interrupt_handler() {
     // Read from keyboard port and process the input
 }
+
 3. Scheduling
 Kernels implement scheduling algorithms to manage the execution of processes, deciding which process runs at any given time based on factors such as priority and fairness.
 
@@ -79,6 +93,7 @@ void round_robin_scheduler() {
         }
     }
 }
+
 Advanced Aspects of Kernels
 1. Kernel Space vs. User Space
 The kernel operates in kernel space, a protected memory area where it has complete control over the system. User applications run in user space, which restricts direct access to hardware and memory for security and stability.
@@ -112,6 +127,7 @@ Copy code
 void map_virtual_to_physical(int virtual_address, int physical_address) {
     page_table[virtual_address] = physical_address;
 }
+
 3. Kernel Modules
 Many modern kernels support loadable kernel modules (LKMs), which allow the dynamic loading and unloading of code into the kernel at runtime.
 
