@@ -57,8 +57,7 @@ View the Wiki page here: [Containerization](https://github.com/ChrisAbdo/IS373/w
 
 ![Alt text](https://www.cloud4u.com/upload/medialibrary/e69/what-is-a-virtualization-techology.png "Virtualization Diagram")
 
-[link](https://github.com/ChrisAbdo/IS373/wiki/Virtualization)
-
+View the Wiki page here: [Virtualization](https://github.com/ChrisAbdo/IS373/wiki/Virtualization)
 
 - Technology that creates virtual versions of computing resources
 - Types:
