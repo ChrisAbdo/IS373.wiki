@@ -9,7 +9,7 @@ documentation about WSL2, all stuff required to run docker, containerization (do
 
 ## 1. WSL2 (Windows Subsystem for Linux 2)
 
-<a href="https://github.com/ChrisAbdo/IS373/wiki/WSL2-(Windows-Subsystem-for-Linux">
+<a href="https://github.com/ChrisAbdo/IS373/wiki/WSL2-(Windows-Subsystem-for-Linux)">
   <img src="https://media.licdn.com/dms/image/D5612AQEmgjGluk75Lw/article-cover_image-shrink_600_2000/0/1681454964046?e=2147483647&v=beta&t=fCN2Q81SbM8gJn35PM2bjLXy-z-RTWlX3iuI6b_arA4" alt="WSL2">
 </a>
 
