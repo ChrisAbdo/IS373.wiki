@@ -60,6 +60,23 @@ WSL2 is the second generation of the Windows Subsystem for Linux. It uses virtua
 - Your Windows file system is mounted under `/mnt/c/` in WSL2.
 - You can access WSL2 files from Windows using `\\wsl$\` in File Explorer.
 
+<details>
+<summary>Common WSL Commands</summary>
+
+| Command                          | Description                       |
+| -------------------------------- | --------------------------------- |
+| `wsl`                            | Open the default WSL distribution |
+| `wsl -d <DistroName>`            | Open a specific distribution      |
+| `wsl --list`                     | List installed distributions      |
+| `wsl --set-default <DistroName>` | Set the default distribution      |
+| `wsl --unregister <DistroName>`  | Unregister/remove a distribution  |
+| `wsl --shutdown`                 | Shutdown all WSL instances        |
+| `wsl --update`                   | Update WSL                        |
+| `wsl --status`                   | Check WSL status and version      |
+| `wsl --help`                     | Display help information          |
+
+</details>
+
 ## Virtualization and Containerization
 
 WSL2 provides excellent support for virtualization and containerization:
