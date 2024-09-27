@@ -1,5 +1,11 @@
 # Introduction to Containerization
 
+Containerization is a revolutionary approach to software development and deployment that has transformed the way applications are built, shipped, and run. This guide will provide an in-depth look at containerization, its benefits, and how it compares to traditional virtualization methods.
+
+![Benefits of Containerized Architecture](https://sp-ao.shortpixel.ai/client/to_webp,q_glossy,ret_img,w_1920,h_1080/https://www.nextlabs.com/wp-content/uploads/Benefits-of-Containerized-Architecture.png)
+
+This image illustrates the key benefits of containerized architecture, showcasing how containerization enhances efficiency, portability, and scalability in modern software development and deployment processes.
+
 ## Table of Contents
 
 1. [What is Containerization?](#what-is-containerization)
@@ -18,8 +24,6 @@
 ## What is Containerization?
 
 Containerization is a lightweight, portable, and efficient method of software virtualization that packages an application and its dependencies into a standardized unit called a container. This container can run consistently on any platform that supports containerization, regardless of the underlying infrastructure.
-
-![Containerization Concept](https://example.com/containerization-concept.png)
 
 ## Benefits of Containerization
 
@@ -41,8 +45,6 @@ While both containers and virtual machines (VMs) provide isolation and virtualiz
 | Boot time   | Seconds              | Minutes                    |
 | Performance | Near-native          | Overhead due to hypervisor |
 | Isolation   | Process-level        | Hardware-level             |
-
-![Containers vs VMs](https://example.com/containers-vs-vms.png)
 
 ## Docker: The Leading Containerization Platform
 
@@ -67,69 +69,87 @@ To start using Docker, follow these steps:
 bash
 docker --version
 
-
 3. Run your first container:
 
 bash
 docker run hello-world
 
-
 ## Basic Docker Commands
 
 Here are some essential Docker commands to get you started:
 
+<details>
+<summary>Common Docker Commands</summary>
+
 bash
+
 # List running containers
+
 docker ps
 
 # List all containers (including stopped ones)
+
 docker ps -a
 
 # Pull an image from Docker Hub
+
 docker pull <image_name>
 
 # Run a container
+
 docker run <image_name>
 
 # Stop a running container
+
 docker stop <container_id>
 
 # Remove a container
+
 docker rm <container_id>
 
 # List Docker images
+
 docker images
 
 # Remove a Docker image
-docker rmi <image_id>
 
+docker rmi <image_id>
 
 ## Creating a Dockerfile
 
 A Dockerfile is used to create custom Docker images. Here's a simple example:
 
 dockerfile
+
 # Use an official Python runtime as the base image
+
 FROM python:3.9-slim
 
 # Set the working directory in the container
+
 WORKDIR /app
 
 # Copy the current directory contents into the container at /app
+
 COPY . /app
 
 # Install any needed packages specified in requirements.txt
+
 RUN pip install --no-cache-dir -r requirements.txt
 
 # Make port 80 available to the world outside this container
+
 EXPOSE 80
 
 # Define environment variable
+
 ENV NAME World
 
 # Run app.py when the container launches
+
 CMD ["python", "app.py"]
 
+</details>
 
 ## Docker Compose
 
@@ -138,19 +158,16 @@ Docker Compose is a tool for defining and running multi-container Docker applica
 yaml
 version: "3"
 services:
-  web:
-    build: .
-    ports:
-      - "5000:5000"
-  redis:
-    image: "redis:alpine"
-
+web:
+build: .
+ports: - "5000:5000"
+redis:
+image: "redis:alpine"
 
 To start the application defined in the docker-compose.yml file, run:
 
 bash
 docker-compose up
-
 
 This will start the defined services (in this case, a web service and a Redis service) as separate containers.
 
